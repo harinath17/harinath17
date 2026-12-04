@@ -1,6 +1,4 @@
-## Hi there 👋
-
-# Hi there, I'm Harinath 👋
+## Hi there I'm Harinath 👋
 
 ### Java Full Stack Developer | Computer Science Student | Aspiring Software Engineer
 
